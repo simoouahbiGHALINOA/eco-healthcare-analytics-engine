@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-healthcare-analytics-engine",
+  "iv": "BEZbc6B7DIOkzaEl",
+  "authTag": "BaBHb7dPnqaHowxmIDF44Q",
+  "ciphertext": "VlXTW2_ZovzMP0w1lkoLxMoxDapix-ZzJYyzOpmt3hnf5DOiXyMXfnnFf2b6QHzKUnAEkluu_PqaRI05WEct6zk1UaMSm5-EMv9InLxlWlEO3ElxKYZIcm0S8lVytZbTDyjFx-LbWou2QF6LoAxhx7C7W-vL1O-O9-11QDRMWiQn9ic3mrNnrJeISK0e8PlnxRgyQLoR2L5ignymmTB-YhTOkeNQvR5W0CRpL-rKao71isNtoPLqaJ1tVYdTMPsuhEQ_HitGP85ottTjXxZbOrQBoXAmT_Dhj8yrsC8MWAaSpmAu9AYbxvL85yOD1UaOWPVL5G1dvXtAOpnH1qQpLwliP2zAUEbXnK_ObIydb0AUZqXEObQr7O1rHAuarc6rAPhMbDtk6GfzbhoSpeR-ZGDFidqXCN5ebgaa2Qjk9A3N3yIBmqMjkuzrFZNoLDky_KVZyZ3KCam_xQyxHw9q3O8ro4otHxFufLpiUs7kSztI4I4DmJlBqZqf5nwkyLoTZ5o7nxJBnWvNwLkkDcVg_ZipdzT6dbZz-NW7EtpmfZcRpaPNdMzXAFsngUs8ISskidZ9LrvjmOSQfU_205vLKS0rNYyAnH2yD4k2hpYhM1P4AsNY8ctCWRxlu_6sDv6sbSNk68sHvwBlWX7aqzXJRK9otMFRgsqNeQjjXeP7hyE4ZQzfft5H067ylo2ByR2SnXvR30C0tUCXbt16vKnW2eCTIxlHzfp45RM6QkrqY8uw9F8MgoB-zkxSvTBuawSHn2Xw9UPyJhGkVdfnBzvd62TGbQ",
+  "encryptedAt": "2026-12-11T08:01:41.778Z"
+}
